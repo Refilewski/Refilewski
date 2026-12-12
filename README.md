@@ -65,7 +65,7 @@ Lightweight Discord Rich Presence for Forza Horizon 2 on Azimuth. A small standa
 
 ### Finished
 
-- **⚡ Wklejka**: a fast, privacy-first code-sharing platform with public, unlisted, password-protected
+- **⚡ [Wklejka](https://wklejka.refil.cc)**: a fast, privacy-first code-sharing platform with public, unlisted, password-protected
   and private pastes, syntax highlighting, expiring pastes and burn-after-read links.
   <sub>Next.js · TypeScript · Supabase · Tailwind · Shiki</sub>
 
