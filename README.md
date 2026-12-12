@@ -63,6 +63,12 @@ Lightweight Discord Rich Presence for Forza Horizon 2 on Azimuth. A small standa
 </tr>
 </table>
 
+### Finished
+
+- **⚡ Wklejka**: a fast, privacy-first code-sharing platform with public, unlisted, password-protected
+  and private pastes, syntax highlighting, expiring pastes and burn-after-read links.
+  <sub>Next.js · TypeScript · Supabase · Tailwind · Shiki</sub>
+
 ### Also on GitHub
 
 - **[MessScrap](https://github.com/Refilewski/MessScrap)**: exports Facebook Messenger chats. <sub>JavaScript</sub>
