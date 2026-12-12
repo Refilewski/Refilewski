@@ -39,6 +39,6 @@
 
   <text x="600" y="132" text-anchor="middle" fill="#F0F6FC" font-family="Segoe UI, Arial, sans-serif" font-size="70" font-weight="800" letter-spacing="8">REFIL</text>
   <rect x="402" y="157" width="396" height="2" rx="1" fill="url(#accent)"/>
-  <text x="600" y="205" text-anchor="middle" fill="#B9C7D8" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="4">WEB • BACKEND • GAME SYSTEMS</text>
-  <text x="600" y="244" text-anchor="middle" fill="#7D8CA3" font-family="Consolas, monospace" font-size="15">clean architecture / performance / polished UX</text>
+  <text x="600" y="205" text-anchor="middle" fill="#B9C7D8" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="4">WEB • GAME MODDING • SERVERS</text>
+  <text x="600" y="244" text-anchor="middle" fill="#7D8CA3" font-family="Consolas, monospace" font-size="15">currently building fh2mods.com</text>
 </svg>
