@@ -63,11 +63,9 @@ Lightweight Discord Rich Presence for Forza Horizon 2 on Azimuth. A small standa
 </tr>
 </table>
 
-### Other open-source things
+### Also on GitHub
 
 - **[MessScrap](https://github.com/Refilewski/MessScrap)**: exports Facebook Messenger chats. <sub>JavaScript</sub>
-- **[FH2VR](https://github.com/Refilewski/FH2VR)**: an experimental (mono, not stereo) VR prototype for FH2,
-  now abandoned and kept for reference. <sub>C++</sub>
 
 ## Stack
 
