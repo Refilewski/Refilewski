@@ -1,0 +1,60 @@
+<svg width="590" height="300" viewBox="0 0 590 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="agarvoid-bg" x1="0" y1="0" x2="590" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E1220"/>
+      <stop offset="1" stop-color="#090C15"/>
+    </linearGradient>
+    <radialGradient id="agarvoid-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(550 -10) rotate(140) scale(442.5 330)">
+      <stop stop-color="#B07CFF" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#B07CFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="agarvoid-edge" x1="0" y1="0" x2="590" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B07CFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#B07CFF"/>
+      <stop offset="1" stop-color="#B07CFF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="agarvoid-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity="0.05"/>
+    </pattern>
+    <clipPath id="agarvoid-clip"><rect width="590" height="300" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#agarvoid-clip)">
+    <rect width="590" height="300" fill="url(#agarvoid-bg)"/>
+    <rect width="590" height="300" fill="url(#agarvoid-dots)"/>
+    <rect width="590" height="300" fill="url(#agarvoid-glow)"/>
+    <rect x="0" y="0" width="590" height="2" fill="url(#agarvoid-edge)">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    
+    <rect x="36" y="36" width="60" height="60" rx="16" fill="#B07CFF" fill-opacity="0.12" stroke="#B07CFF" stroke-opacity="0.35"/>
+    <g transform="translate(34 34) scale(1)">
+    <circle cx="26" cy="34" r="15" fill="#B07CFF" fill-opacity="0.85"/>
+    <circle cx="44" cy="22" r="8" fill="#B07CFF" fill-opacity="0.55"/>
+    <circle cx="46" cy="44" r="4.5" fill="#E6EDF3" fill-opacity="0.8"/>
+    <circle cx="14" cy="16" r="3" fill="#E6EDF3" fill-opacity="0.6"/></g>
+    <text x="116" y="62" fill="#F0F6FC" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="800">AgarVoid</text>
+    
+  <g>
+    <rect x="116" y="74" width="153" height="26" rx="13" fill="#B07CFF" fill-opacity="0.14" stroke="#B07CFF" stroke-opacity="0.45"/>
+    
+  <circle cx="131" cy="87" r="5" fill="#B07CFF"/>
+  <circle cx="131" cy="87" r="5" fill="none" stroke="#B07CFF" stroke-width="2">
+    <animate attributeName="r" values="5;13" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-opacity" values="0.9;0" dur="2s" repeatCount="indefinite"/>
+  </circle>
+    <text x="146" y="91.5" fill="#B07CFF" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.2">IN DEVELOPMENT</text>
+  </g>
+    <text x="554" y="58" text-anchor="end" fill="#7D8CA3" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="13">private</text>
+    <text x="36" y="148" fill="#A9B5C6" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="19">Cell-eating browser game with Self-Feed, Crazy</text>
+    <text x="36" y="176" fill="#A9B5C6" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="19">Big and Splitplay modes, teams, bots and online</text>
+    <text x="36" y="204" fill="#A9B5C6" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="19">rooms on its own real-time game server.</text>
+    
+    <rect x="36" y="236" width="81" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="76.5" y="254.5" text-anchor="middle" fill="#C9D3E0" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="13">Next.js</text>
+    <rect x="125" y="236" width="104" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="177" y="254.5" text-anchor="middle" fill="#C9D3E0" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="13">TypeScript</text>
+    <rect x="237" y="236" width="96" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="285" y="254.5" text-anchor="middle" fill="#C9D3E0" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="13">WebSocket</text>
+  </g>
+  <rect x="0.75" y="0.75" width="588.5" height="298.5" rx="21.25" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1.5"/>
+</svg>

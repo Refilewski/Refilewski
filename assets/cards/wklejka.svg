@@ -1,0 +1,56 @@
+<svg width="590" height="300" viewBox="0 0 590 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="wklejka-bg" x1="0" y1="0" x2="590" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E1220"/>
+      <stop offset="1" stop-color="#090C15"/>
+    </linearGradient>
+    <radialGradient id="wklejka-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(550 -10) rotate(140) scale(442.5 330)">
+      <stop stop-color="#2DD4BF" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wklejka-edge" x1="0" y1="0" x2="590" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2DD4BF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="wklejka-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity="0.05"/>
+    </pattern>
+    <clipPath id="wklejka-clip"><rect width="590" height="300" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#wklejka-clip)">
+    <rect width="590" height="300" fill="url(#wklejka-bg)"/>
+    <rect width="590" height="300" fill="url(#wklejka-dots)"/>
+    <rect width="590" height="300" fill="url(#wklejka-glow)"/>
+    <rect x="0" y="0" width="590" height="2" fill="url(#wklejka-edge)">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    
+    <rect x="36" y="36" width="60" height="60" rx="16" fill="#2DD4BF" fill-opacity="0.12" stroke="#2DD4BF" stroke-opacity="0.35"/>
+    <g transform="translate(34 34) scale(1)">
+    <path d="M22 18L10 32L22 46" stroke="#2DD4BF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M42 18L54 32L42 46" stroke="#2DD4BF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M36 14L28 50" stroke="#E6EDF3" stroke-width="4.5" stroke-linecap="round"/></g>
+    <text x="116" y="62" fill="#F0F6FC" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="800">Wklejka</text>
+    
+  <g>
+    <rect x="116" y="74" width="82" height="26" rx="13" fill="#2DD4BF" fill-opacity="0.14" stroke="#2DD4BF" stroke-opacity="0.45"/>
+    
+    <text x="130" y="91.5" fill="#2DD4BF" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.2">SHIPPED</text>
+  </g>
+    <text x="554" y="58" text-anchor="end" fill="#7D8CA3" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="13">wklejka.refil.cc ↗</text>
+    <text x="36" y="148" fill="#A9B5C6" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="19">Privacy-first code sharing: unlisted, password-</text>
+    <text x="36" y="176" fill="#A9B5C6" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="19">protected and private pastes, syntax highlighting,</text>
+    <text x="36" y="204" fill="#A9B5C6" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="19">expiring pastes and burn-after-read links.</text>
+    
+    <rect x="36" y="236" width="81" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="76.5" y="254.5" text-anchor="middle" fill="#C9D3E0" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="13">Next.js</text>
+    <rect x="125" y="236" width="88" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="169" y="254.5" text-anchor="middle" fill="#C9D3E0" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="13">Supabase</text>
+    <rect x="221" y="236" width="88" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="265" y="254.5" text-anchor="middle" fill="#C9D3E0" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="13">Tailwind</text>
+    <rect x="317" y="236" width="65" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="349.5" y="254.5" text-anchor="middle" fill="#C9D3E0" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="13">Shiki</text>
+  </g>
+  <rect x="0.75" y="0.75" width="588.5" height="298.5" rx="21.25" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1.5"/>
+</svg>
